@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "swara-trainer",
-    "slug": "swara-trainer",
+    "name": "SwaraSadhana",
+    "slug": "swara-sadhana",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,15 +16,29 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.sriramwaits.swarasadhana",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "82712c03-3999-46ba-a139-57da14bc11e0"
+      }
     }
   }
 }
